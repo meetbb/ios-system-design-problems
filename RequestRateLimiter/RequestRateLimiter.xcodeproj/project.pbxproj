@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1539F41630D26B260004E823 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 1539F41530D26B260004E823 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1539F3F930D264550004E823 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		1539F3EB30D264550004E823 /* RequestRateLimiter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RequestRateLimiter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1539F3F830D264550004E823 /* RequestRateLimiterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RequestRateLimiterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1539F40230D264550004E823 /* RequestRateLimiterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RequestRateLimiterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1539F41530D26B260004E823 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		1539F3E230D264550004E823 = {
 			isa = PBXGroup;
 			children = (
+				1539F41530D26B260004E823 /* README.md */,
 				1539F3ED30D264550004E823 /* RequestRateLimiter */,
 				1539F3FB30D264550004E823 /* RequestRateLimiterTests */,
 				1539F40530D264550004E823 /* RequestRateLimiterUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1539F41630D26B260004E823 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
